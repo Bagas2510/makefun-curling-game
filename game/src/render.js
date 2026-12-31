@@ -83,7 +83,7 @@ function drawSheet(ctx, state) {
   rr(ctx, HACK.x - 26, HACK.y + 6, 14, 24, 4); ctx.fill();
   text(ctx, 'HACK', HACK.x - 19, HACK.y + 52, 12, 'rgba(25,70,105,0.8)', 'center', '700');
   // club banner along the top board
-  text(ctx, '❄  PEBBLE & PINE CURLING CLUB  ❄', SHEET.x + SHEET.w / 2, SHEET.y - 34, 17, '#cfe8f5', 'center', '800');
+  text(ctx, '❄  PEBBLE & PINE CURLING CLUB  ❄', SHEET.x + SHEET.w / 2, SHEET.y - 13, 15, '#cfe8f5', 'center', '800');
 }
 
 export function drawStone(ctx, s, highlight) {
